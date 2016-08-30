@@ -1,0 +1,4 @@
+#Tue Aug 30 18:50:42 EDT 2016
+version=1
+metadata.repository.factory.order=content.xml.xz,content.xml,\!
+artifact.repository.factory.order=artifacts.xml.xz,artifacts.xml,\!
